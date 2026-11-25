@@ -101,36 +101,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  display: block;
   align-self: flex-start;
-  color: #e0ded3;
-  font-size: 36px;
-  font-weight: 650;
-  letter-spacing: -1.6px;
-  line-height: 1;
+  width: 100%;
+  max-width: 202px;
+  aspect-ratio: 3;
 }
 
-.brand-mark {
-  display: inline-block;
-  width: 32px;
-  height: 35px;
-  background: var(--accent);
-  color: #23221f;
-  border-radius: 5px;
-  font: bold 32px/37px var(--serif);
-  text-align: center;
-  letter-spacing: -4px;
-  padding-right: 4px;
-}
-
-.brand-mark span {
-  color: #23221f;
-}
-
-.brand-period {
-  color: var(--orange);
+.brand-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .workspace-label {
@@ -1940,14 +1922,7 @@ input[type=checkbox] {
     display: block;
   }
   .brand {
-    font-size: 29px;
-    gap: 8px;
-  }
-  .brand-mark {
-    width: 27px;
-    height: 29px;
-    font-size: 27px;
-    line-height: 31px;
+    width: 136px;
   }
   .workspace-label {
     position: absolute;

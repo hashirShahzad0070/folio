@@ -1,6 +1,7 @@
 ﻿'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { ArrowUpRight, BookOpen, Layers, LayoutDashboard, Plus, Radio } from 'lucide-react';
 
@@ -16,7 +17,9 @@ export default function Navbar() {
 
   return (
     <aside className="sidebar">
-      <Link href="/" className="brand" aria-label="Folio home"><span className="brand-mark">f<span>.</span></span><span>folio<span className="brand-period">.</span></span></Link>
+      <Link href="/" className="brand" aria-label="Folio home">
+        <Image src="/logo.png" alt="Folio — Web scraper" width={2172} height={724} sizes="(max-width: 650px) 136px, 202px" className="brand-image" priority />
+      </Link>
       <div className="workspace-label"><span className="avatar" aria-hidden="true">P</span><div>Personal workspace<small>Research & collections</small></div></div>
       <Link href="/scraper" className="button primary sidebar-add"><Plus size={15} />New extraction</Link>
       <div className="nav-section"><span className="nav-label">Workspace</span><nav aria-label="Main navigation">{links.map(({ href, label, icon: Icon }) => <Link key={href} href={href} className={`nav-link ${pathname === href ? 'active' : ''}`} aria-current={pathname === href ? 'page' : undefined}><Icon size={17} strokeWidth={1.6} /><span>{label}</span></Link>)}</nav></div>
