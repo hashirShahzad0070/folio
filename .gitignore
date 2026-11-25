@@ -1,0 +1,54 @@
+﻿# Dependencies and Python environments
+node_modules/
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+*.egg
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.codex/
+.agents/
+
+# Build output and development state
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.scrapy/
+.vercel/
+.runtime/
+artifacts/
+Microsoft/
+
+# Logs, datasets, and database storage
+*.log
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.jl
+postgres-data/
+pgdata/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
